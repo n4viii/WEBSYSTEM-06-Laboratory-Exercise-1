@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Favorite Artist Age Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Favorite Artist Age</h1>
+        <p>Enter your favorite artist's age to compare it with Google.</p>
+
+        <input type="number" id="ageInput" placeholder="Enter age">
+        <button onclick="checkAge()">Check Age</button>
+
+        <p id="result"></p>
+    </div>
+<!-- ALERT MESSAGE -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>Notice</h2>
+        <p id="modalMessage"></p>
+        <button onclick="closeModal()">OK</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
